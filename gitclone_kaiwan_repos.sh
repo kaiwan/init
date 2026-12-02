@@ -18,10 +18,11 @@ https://github.com/kaiwan/L5_kernel_debug \
 https://github.com/kaiwan/procmap \
 https://github.com/kaiwan/hacksec \
 https://github.com/kaiwan/trccmd \
+https://github.com/PacktPublishing/Linux-Device-Drivers-in-Action \
 https://github.com/PacktPublishing/Linux-Kernel-Programming_2E \
 https://github.com/PacktPublishing/Linux-Kernel-Programming-Part-2 \
 https://github.com/PacktPublishing/Linux-Kernel-Debugging \
-https://github.com/kaiwan/Hands-on-System-Programming-with-Linux \
+https://github.com/PacktPublishing/Hands-on-System-Programming-with-Linux \
 https://github.com/kaiwan/flamegrapher \
 
 )
